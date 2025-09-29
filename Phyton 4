@@ -1,0 +1,11 @@
+try:
+    n = int(input("digite um numero inteiro para dividir 10 por ele: "))
+
+    if n == 0:
+        print("nao é possível dividir por zero")
+    else:
+        resultado = 10 / n
+        print("resultado da divisao: {resultado}")
+
+except ValueError:
+    print("voce não digitou um número inteiro")
